@@ -40168,7 +40168,7 @@ Escape Timer: %*]]
 			Icon = 79685990879972,
 			IconSize = UDim2.fromOffset(32, 32),
 			CornerRadius = 6,
-			Compact = true,
+			Compact = false,
 			Animations = {
 				ToggleWindow = false,
 				TabSwitch = true,
